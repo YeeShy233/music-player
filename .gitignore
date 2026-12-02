@@ -1,0 +1,26 @@
+# 签名材料：whaleplayer.pfx 里是私钥，永远别提交
+sign/
+
+# 构建产物
+dist/
+*.exe
+*.pdb
+*.old
+*.log
+
+# 测试素材与临时目录（含受版权保护的歌曲）
+testmusic/
+tmp/
+cache/
+playstats.txt
+gain.dat
+whale.cfg
+
+# 内部工作记录
+.workbuddy/
+PROMPT*.md
+REPORT.md
+STATUS.md
+
+# 根目录下的零散截图（正式截图放 docs/screenshots/）
+shot-*.png
