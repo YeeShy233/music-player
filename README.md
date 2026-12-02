@@ -1,5 +1,7 @@
 # WhalePlayer
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 基于 C# 与 WPF 实现的 Windows 本地音乐播放器。全部代码集中在单个源文件中，不引入第三方依赖，编译产物为约 500 KB 的原生可执行文件。
 
 ![主界面](docs/screenshots/main.png)
@@ -75,4 +77,4 @@ build.cmd
 
 ## 许可证
 
-本项目尚未选择开源许可证，默认保留所有权利。
+本项目基于 [MIT License](LICENSE) 开源。
